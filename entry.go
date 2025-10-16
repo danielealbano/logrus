@@ -346,7 +346,7 @@ func (entry *Entry) Panic(args ...interface{}) {
 
 func (entry *Entry) Logf(level Level, format string, args ...interface{}) {
 	if entry.Logger.IsLevelEnabled(level) {
-		entry.Log(level, fmt.Sprintf(format, args...))
+		entry.log(level, fmt.Sprintf(format, args...))
 	}
 }
 
